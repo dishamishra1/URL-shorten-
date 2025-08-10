@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>URL Shortener</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔗 URL Shortener</h1>
+            <p>Shorten your URLs quickly and easily</p>
+        </header>
+
+        <main>
+            <div class="url-form">
+                <form id="shortenForm">
+                    <div class="input-group">
+                        <input type="url" id="longUrl" placeholder="Enter your URL here..." required>
+                        <button type="submit">Shorten</button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="result" class="result hidden">
+                <div class="result-card">
+                    <h3>Your shortened URL:</h3>
+                    <div class="url-display">
+                        <input type="text" id="shortUrl" readonly>
+                        <button id="copyBtn" onclick="copyUrl()">Copy</button>
+                    </div>
+                    <div class="url-info">
+                        <p><strong>Original URL:</strong> <span id="originalUrl"></span></p>
+                        <p><strong>Clicks:</strong> <span id="clickCount">0</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-section">
+                <h2>Recent URLs</h2>
+                <div id="urlList" class="url-list">
+                    <!-- URLs will be loaded here -->
+                </div>
+            </div>
+            <h2>This Project is built by Disha Mishra with ❤️</h2>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
